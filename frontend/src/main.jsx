@@ -5,6 +5,8 @@ import App from './App.jsx'
 import User from './components/User.jsx'
 import Tasks from './components/Tasks.jsx'
 import TaskDetails from './components/TaskDetails.jsx'
+import Workspaces from './components/Workspaces.jsx'
+import WorkspaceDetails from './components/WorkspaceDetails.jsx'
 import AppLayout from './layout/applayout.jsx'
 import PublicLayout from './layout/publiclayout.jsx'
 import Login from './pages/login.jsx'
@@ -21,6 +23,8 @@ createRoot(document.getElementById('root')).render(
       <Route element={<ProtectedRouter />}>
       <Route element={<AppLayout />}>
         <Route path="/" element={<App />} />
+        <Route path="workspaces" element={<Workspaces />} />
+        <Route path="workspaces/:workspaceId" element={<WorkspaceDetails />} />
         <Route path="user" element={<User />} />
         <Route path="tasks" element={<Tasks />} />
         <Route path="tasks/:taskId" element={<TaskDetails />} />

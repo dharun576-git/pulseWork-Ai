@@ -6,6 +6,47 @@ import User from "../models/User.js";
 
 const router = Router();
 
+router.post("/add",async(req,res)=>{
+  const content=req.body?.content;
+  let workspaceName=content?.name;
+  let userId=content?.userId;
+  let result=await WorkSpace.create({name: workspaceName,userId:userId})
+  if(result){
+    let MapResult=await Map.create({userId:userId,workspaceId: result._id,r})
+    if(MapResult){
+      res.join({message:"Workspace created successfully",result});
+      const workspaceHandler=req.app.get("woekspaceHandler");
+      workspaceHandler.joinRoom(userId,result._id).catch((err)=>{
+        console.error("error joined room:",err);
+      })
+    }
+  }
+  res.status(400).json({message:"Workspace creation failed"});
+})
+
+router.post("/addUser/:workspaceId",async(req,res)=>{
+   const content=req.body?.content;
+  let workspaceName=content?.name;
+  let userId=content?.userId;
+  let result=await WorkSpace.create({name: workspaceName,userId:userId})
+  if(result){
+    let MapResult=await Map.create({userId:userId,workspaceId: result._id,r})
+    if(MapResult){
+      res.join({message:"Workspace created successfully",result});
+      const workspaceHandler=req.app.get("woekspaceHandler");
+      workspaceHandler.joinRoom(userId,result._id).catch((err)=>{
+        console.error("error joined room:",err);
+      })
+    }
+  }
+  res.status(400).json({message:"Workspace creation failed"});
+})
+
+
+
+
+
+
 router.get("/", async (req, res) => {
   try {
     const memberships = await Map.find({ userId: req.user.userId })
@@ -57,6 +98,27 @@ router.get("/:workspaceId", async (req, res) => {
     res.status(500).json({ message: error.message });
   }
 });
+
+router.post("/wsTask",(req,res)=>{
+  const {title,description=' ',status='to do',owner,workspaceId}=req.body
+  Task.insertOne({
+    title: title,
+    description: description,
+    status: status,
+    owner: owner,
+    userId: req.useruserId,
+    workspaceId: workspaceId,
+    taskVisiblity:"public"
+  }).then((result)=>{
+    const workspaceHandler=req.app.get("workspaceHandler");
+    workspaceHandler.broadCastEvent(workspaceId, "new_task",result);
+    res.json(result)
+  }).catch((err)=>{
+    console.log(err)
+    res.status(400).json({error: err})
+  })
+})
+
 
 router.post("/", async (req, res) => {
   const name = req.body?.name?.trim();

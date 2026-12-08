@@ -10,19 +10,37 @@ import aiRouter from "./routes/ai.js";
 import http from "http";
 import { Server } from "socket.io";
 import WorkSpace from "./routes/workSpace.js";
-import initializeSockets from "./sockets/socketAuth.js";
-
+import socketAuth from "./sockets/socketAuth.js";
+import socketHandler from "./sockets/socketHandler.js";
+import workspaceHandler from "./sockets/workspaceHandler.js";
+import logger from "./config/logger.js";
+import { write } from "fs";
+import { log } from "console";
+import morgan from 'morgan';
 
 const app = express();
 
 const server = http.createServer(app);
 const io = new Server(server, {
   cors: {
-    origin: true,
-    methods: ["GET", "POST"],
+    origin: process.env.FRONTEND_URL || "http://localhost:5173",
   },
 });
-initializeSockets(io);
+
+io.use(socketAuth);
+socketHandler(io);
+app.set("workspaceHandler", workspaceHandler(io));
+
+
+app.use(morgan("combined",{
+  stream:{
+    write:(message)=>{
+      logger.http(message.trim());
+    }
+  }
+}));
+
+
 app.set("io", io);
 
 const PORT = process.env.PORT || 3000;
@@ -33,7 +51,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/api/ai", requireAuth,aiRouter);
 
 app.use((req, res, next) => {
-  console.log("Received request:", req.method, req.path);
+  logger.info("Received request:", req.method, req.path);
   next();
 });
 
@@ -53,11 +71,11 @@ app.get("/", (req, res) => {
 
 mongoose.connect(process.env.MONGO_URL)
   .then(() => {
-    console.log(`MongoDB connected to database: ${mongoose.connection.name}`);
-    server.listen(PORT, () => console.log(`server running at http://localhost:${PORT}`));
+    logger.info(`MongoDB connected to database: ${mongoose.connection.name}`);
+    server.listen(PORT, () => logger.info(`server running at http://localhost:${PORT}`));
   })
   .catch((error) => {
-    console.error("MongoDB connection failed:", error.message);
+    logger.error("MongoDB connection failed:", error.message);
     process.exit(1);
   });
 

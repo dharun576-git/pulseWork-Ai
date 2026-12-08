@@ -16,6 +16,9 @@ const AppLayout = () => {
         <aside className="w-[220px] shrink-0 border-r border-[#929db0] bg-[#edf1f7] p-5 max-md:w-full max-md:border-b max-md:border-r-0 max-md:p-3">
           <nav aria-label="Main navigation" className="flex flex-col gap-3 max-md:flex-row">
             <NavLink to="/" end className={navLinkClass}>
+              Dashboard
+            </NavLink>
+            <NavLink to="/workspaces" className={navLinkClass}>
               Workspaces
             </NavLink>
             <NavLink to="/tasks" className={navLinkClass}>

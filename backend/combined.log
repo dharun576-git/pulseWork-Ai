@@ -1,0 +1,185 @@
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"Received request:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"error","message":"MongoDB connection failed:"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:37:59.824Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:37:59.829Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:38:00.846Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:38:00.851Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:38:27.861Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:38:27.867Z'
+}
+{"level":"info","message":"MongoDB connected to database: pulseworks"}
+{"level":"info","message":"server running at http://localhost:3000"}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:38:47.971Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:38:47.979Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T04:39:31.666Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T04:39:31.679Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:41:42.199Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:41:42.206Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:05.830Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:05.839Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:07.700Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T04:47:07.707Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T04:51:07.732Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:04:51:07 +0000] "GET /api/users HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T04:51:07.757Z'
+}

@@ -3,6 +3,12 @@ import { Link, useSearchParams } from "react-router";
 const Navbar = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const searchValue = searchParams.get("q") ?? "";
+  let userName = "";
+  try {
+    userName = JSON.parse(localStorage.getItem("User") ?? "{}").name ?? "";
+  } catch {
+    userName = "";
+  }
 
   const handleSearchChange = (event) => {
     const value = event.target.value;
@@ -27,16 +33,18 @@ const Navbar = () => {
         PulseWorks
       </Link>
       <label className="w-full">
-        <span className="sr-only">Search users or tasks</span>
+        <span className="sr-only">Search tasks or workspaces</span>
         <input
           type="search"
           value={searchValue}
           onChange={handleSearchChange}
-          placeholder="Search"
+          placeholder="Search tasks or workspaces"
           className="h-[50px] w-full rounded-md border-2 border-[#929db0] bg-white px-4 text-base text-zinc-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#203b5e]"
         />
       </label>
-      <span aria-hidden="true" />
+      <span className="justify-self-end text-right text-base font-semibold text-[#203b5e] max-sm:hidden">
+        {userName ? `Hello, ${userName}` : ""}
+      </span>
     </header>
   );
 };

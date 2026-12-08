@@ -22,7 +22,10 @@ npm install
 npm run dev
 ```
 
-You should see `MongoDB connected to database: pulseworks` and `API running at http://localhost:3000`.
+Set `MONGO_URL` and `JWT_SECRET` in `backend/.env` before starting the server.
+Socket.IO accepts the Vite development origin `http://localhost:5173` by default;
+set `FRONTEND_URL` in `backend/.env` if the frontend uses a different origin.
+You should see `MongoDB connected to database: pulseworks` and the API at `http://localhost:3000`.
 
 ## 3. Start the frontend
 Open another terminal:
