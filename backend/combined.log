@@ -183,3 +183,238 @@
   level: 'http',
   timestamp: '2026-12-08T04:51:07.757Z'
 }
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:07.402Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:07.408Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:08.494Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:08.503Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:10 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:10.120Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:36:10.145Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:10 +0000] "POST /api/auth/login HTTP/1.1" 200 392 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:10.275Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:10 +0000] "OPTIONS /api/tasks HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:10.315Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:10 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:10.317Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:36:10.318Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:36:10.323Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:10 +0000] "GET /api/tasks HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:10.331Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:11.971Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:11.983Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:15 +0000] "OPTIONS /api/tasks HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:15.507Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:36:15.509Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:15 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:15.522Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:15 +0000] "GET /api/tasks HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:15.534Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:36:15.536Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:36:15 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:36:15.565Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-08T09:48:19.223Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-08T09:48:19.232Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:48:19 +0000] "OPTIONS /api/auth/login HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:48:19.266Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:48:19.283Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:48:19 +0000] "POST /api/auth/login HTTP/1.1" 200 392 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:48:19.378Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:48:19 +0000] "OPTIONS /api/tasks HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:48:19.405Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:48:19 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:48:19.407Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:48:19.408Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-08T09:48:19.414Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:48:19 +0000] "GET /api/tasks HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:48:19.421Z'
+}
+{
+  message: '::1 - - [08/Dec/2026:09:48:19 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-08T09:48:19.442Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-09T03:02:39.328Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T03:02:39.364Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-09T03:02:43.792Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T03:02:43.810Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:02:47 +0000] "OPTIONS /api/tasks HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:02:47.946Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-09T03:02:47.952Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:02:47 +0000] "OPTIONS /api/workspace HTTP/1.1" 204 0 "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:02:47.983Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:02:48 +0000] "GET /api/tasks HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:02:48.009Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-09T03:02:48.013Z'
+}
+{
+  message: '::1 - - [09/Dec/2026:03:02:48 +0000] "GET /api/workspace HTTP/1.1" 304 - "http://localhost:5173/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-09T03:02:48.074Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-09T04:01:14.212Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T04:01:14.224Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-09T04:06:23.592Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T04:06:23.604Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-09T04:06:25.409Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-09T04:06:25.419Z'
+}
