@@ -10,7 +10,7 @@ import WorkspaceDetails from './components/WorkspaceDetails.jsx'
 import AppLayout from './layout/applayout.jsx'
 import PublicLayout from './layout/publiclayout.jsx'
 import Login from './pages/login.jsx'
-import Register from './pages/Register.jsx'
+import Register from './pages/register.jsx';
 import ProtectedRouter from './components/ProtectedRouter.jsx'
 
 createRoot(document.getElementById('root')).render(

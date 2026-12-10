@@ -418,3 +418,73 @@
   level: 'info',
   timestamp: '2026-12-09T04:06:25.419Z'
 }
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-10T09:06:40.472Z'
+}
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-10T09:07:54.908Z'
+}
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-10T09:09:14.705Z'
+}
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-10T09:12:23.398Z'
+}
+{
+  message: 'MongoDB connected to database: test',
+  level: 'info',
+  timestamp: '2026-12-10T09:20:11.830Z'
+}
+{
+  message: 'MongoDB connected to database: test',
+  level: 'info',
+  timestamp: '2026-12-10T09:21:54.230Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-10T09:24:21.223Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-10T09:24:33.633Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-10T09:25:58.220Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-10T09:25:58.225Z'
+}
+{
+  level: 'info',
+  message: 'Received request:',
+  timestamp: '2026-12-10T09:26:12.049Z'
+}
+{
+  message: '::1 - - [10/Dec/2026:09:26:12 +0000] "GET / HTTP/1.1" 200 47 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.150.0 Chrome/150.0.7871.250 Electron/43.8.13 Safari/537.36"',
+  level: 'http',
+  timestamp: '2026-12-10T09:26:12.057Z'
+}
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-10T09:41:41.547Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-10T09:41:41.552Z'
+}
