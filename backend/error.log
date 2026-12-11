@@ -38,3 +38,8 @@
   message: 'MongoDB connection failed:',
   timestamp: '2026-12-11T09:06:51.597Z'
 }
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-11T10:06:56.756Z'
+}

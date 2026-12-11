@@ -1,0 +1,32 @@
+name: To execute frontend test
+
+on:
+  push:
+    branches:
+       -main
+
+
+jobs:
+  frontend-build:
+     runs-on: ubuntu-latest
+
+     default:
+       run:
+        working-directory: frontend
+
+  
+     steps:
+      - name: checking into the repo
+        uses: actions/checkout@v7
+
+        
+      - name: set up node version
+        uses: actions/setup-node@v7
+        with: 
+          node-version "26"
+
+      - name: Install dependicies
+        run: npm install
+
+      - name: Run the build
+        runs: npm run build
