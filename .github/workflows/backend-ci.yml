@@ -5,6 +5,12 @@ on:
     branches:
       - main
 
+
+env:
+   MONGO_URL: mongodb+srv://dharunravivarman1_db_user:dharun1234@internship.tm9rmva.mongodb.net/pulseworks
+   JWT_SECRET: some-random-long-string
+
+
 jobs:
   backend-tests:
     runs-on: ubuntu-latest
@@ -13,6 +19,10 @@ jobs:
     default:
       run:
         working-directory: /backend
+
+    steps:
+      - name: checking into the repo
+        uses: actions/checkout@v7
 
     steps:
       - name: set up node version
