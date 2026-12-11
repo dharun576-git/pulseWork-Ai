@@ -22,7 +22,7 @@ const Login = () => {
   const navigate = useNavigate();
   const onSubmit = async(data) => {
     try{
-      let res=await axios.post("http://localhost:3000/api/auth/login", data)
+      let res=await axios.post("import.meta.env.Vite_API_URL/api/auth/login", data)
       
         localStorage.setItem("Token", res.data.token);
         localStorage.setItem("User", JSON.stringify(res.data.user));

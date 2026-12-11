@@ -23,7 +23,7 @@ const Register = () => {
   const navigate = useNavigate();
   const onSubmit = async(data) => {
     try{
-      await axios.post("http://localhost:3000/api/auth/register",data)
+      await axios.post("/api/auth/register",data)
       alert("register successful, Redirected you to login page")
       navigate("/login")
     }catch(err){
