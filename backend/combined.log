@@ -503,3 +503,13 @@
   message: 'MongoDB connection failed:',
   timestamp: '2026-12-11T03:22:10.813Z'
 }
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-11T04:06:49.376Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-11T04:06:49.399Z'
+}
