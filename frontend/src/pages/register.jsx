@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "react-router";
-import axios from "axios";
+import api from "../api"; // Adjust path if api.js is in a different folder (e.g., "./api" or "../utils/api")
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -21,15 +21,16 @@ const Register = () => {
   });
 
   const navigate = useNavigate();
-  const onSubmit = async(data) => {
-    try{
-      await axios.post("/api/auth/register",data)
-      alert("register successful, Redirected you to login page")
-      navigate("/login")
-    }catch(err){
-        setError("root", 
-          {message: err.response?.data?.message || "Register failed"});
-      };
+  const onSubmit = async (data) => {
+    try {
+      await api.post("/api/auth/register", data);
+      alert("register successful, Redirected you to login page");
+      navigate("/login");
+    } catch (err) {
+      setError("root", {
+        message: err.response?.data?.message || "Register failed",
+      });
+    }
   };
 
   return (

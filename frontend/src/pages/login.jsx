@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "react-router";
-import axios from "axios";
+import api from "../api"; // Adjust path if api.js is in a different folder (e.g., "./api" or "../utils/api")
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -20,19 +20,19 @@ const Login = () => {
   });
 
   const navigate = useNavigate();
-  const onSubmit = async(data) => {
-    try{
-      let res=await axios.post("import.meta.env.VITE_API_URL/api/auth/login", data)
-      
-        localStorage.setItem("Token", res.data.token);
-        localStorage.setItem("User", JSON.stringify(res.data.user));
-        navigate("/",{replace: true});    
-  }
-      catch(error) {
-        setError("root",
-          {  message: error.response?.data?.message || "Unable to login. Check the backend." });
-      }
-  }
+  const onSubmit = async (data) => {
+    try {
+      let res = await api.post("/api/auth/login", data);
+
+      localStorage.setItem("Token", res.data.token);
+      localStorage.setItem("User", JSON.stringify(res.data.user));
+      navigate("/", { replace: true });
+    } catch (error) {
+      setError("root", {
+        message: error.response?.data?.message || "Unable to login. Check the backend.",
+      });
+    }
+  };
 
   return (
     <main className="grid min-h-dvh place-items-center bg-white px-4 py-6 font-sans text-[#242424]">
