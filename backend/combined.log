@@ -533,3 +533,13 @@
   level: 'info',
   timestamp: '2026-12-11T06:25:38.843Z'
 }
+{
+  message: 'MongoDB connected to database: pulseworks',
+  level: 'info',
+  timestamp: '2026-12-11T07:36:28.295Z'
+}
+{
+  message: 'server running at http://localhost:3000',
+  level: 'info',
+  timestamp: '2026-12-11T07:36:28.311Z'
+}
