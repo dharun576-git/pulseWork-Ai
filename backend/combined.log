@@ -543,3 +543,8 @@
   level: 'info',
   timestamp: '2026-12-11T07:36:28.311Z'
 }
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-11T09:06:51.597Z'
+}

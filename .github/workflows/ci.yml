@@ -7,7 +7,7 @@ on:
 
 jobs:
    sample-test:
-      runner: ubuntu-latest
+      runs-on: ubuntu-latest
 
 
       step:
