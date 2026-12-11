@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router';
 import TaskForm from './TaskForm';
 import api from '../api';
 
-const API_URL = 'import.meta.env.Vite_API_URL/api/tasks';
+const API_URL = 'import.meta.env.VITE_API_URL/api/tasks';
 const statusFilters = ['All', 'To do', 'In progress', 'Done'];
 
 const Tasks = () => {
