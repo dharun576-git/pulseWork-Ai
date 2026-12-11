@@ -488,3 +488,18 @@
   level: 'info',
   timestamp: '2026-12-10T09:41:41.552Z'
 }
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-10T13:53:50.289Z'
+}
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-11T03:06:59.491Z'
+}
+{
+  level: 'error',
+  message: 'MongoDB connection failed:',
+  timestamp: '2026-12-11T03:22:10.813Z'
+}
